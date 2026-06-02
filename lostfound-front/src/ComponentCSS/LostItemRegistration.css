@@ -1,0 +1,331 @@
+/* ── PAGE WRAPPER — .study-page-wrapper ── */
+.li-page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=2073&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ── GLASS CONTAINER — .glass-login-container ── */
+.li-glass-container {
+  display: flex;
+  width: 900px;
+  min-height: 560px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(5px);
+  border-radius: 30px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+/* ── LEFT PANEL — .academic-visual-panel ── */
+/* Exact same blue gradient as login */
+.li-visual-panel {
+  flex: 1.1;
+  background: linear-gradient(180deg, #5c7cfa 0%, #339af0 100%);
+  padding: 45px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* .brand-header-flex */
+.li-brand-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+/* .logo-icon-circle */
+.li-logo-circle {
+  background: white;
+  color: #339af0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.li-brand-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+}
+
+/* .illustration-box */
+.li-illustration-area {
+  position: relative;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.li-illustration-stack {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* .central-bag */
+.li-central-bag {
+  font-size: 130px;
+  z-index: 2;
+  filter: drop-shadow(0 15px 20px rgba(0,0,0,0.2));
+}
+
+/* .floating-search */
+.li-floating-search {
+  font-size: 58px;
+  position: absolute;
+  left: -10px;
+  top: -5px;
+  transform: rotate(-15deg);
+  animation: liGentleFloat 4s ease-in-out infinite;
+  z-index: 3;
+}
+
+@keyframes liGentleFloat {
+  0%, 100% { transform: translateY(0) rotate(-15deg); }
+  50%       { transform: translateY(-12px) rotate(-10deg); }
+}
+
+/* .ground-shadow */
+.li-ground-shadow {
+  width: 110px;
+  height: 12px;
+  background: rgba(0,0,0,0.1);
+  border-radius: 50%;
+  margin-top: -10px;
+  filter: blur(8px);
+}
+
+/* .brand-slogan */
+.li-brand-slogan {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+.li-brand-slogan p {
+  margin: 0;
+}
+
+/* Auto ID pill */
+.li-id-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 50px;
+  padding: 10px 18px;
+}
+
+.li-id-label {
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+.li-id-value {
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+/* ── RIGHT PANEL — .login-form-panel ── */
+.li-form-panel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 40px 50px;
+  background: white;
+  overflow-y: auto;
+}
+
+.li-form-inner {
+  width: 100%;
+}
+
+/* .welcome-greet */
+.li-welcome-greet {
+  text-align: center;
+  font-size: 2rem;
+  color: #212529;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+/* .modern-field-group */
+.li-field-group {
+  background: #f1f3f5;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  padding: 13px 20px;
+  margin-bottom: 4px;
+  border: 1px solid transparent;
+  transition: 0.2s;
+}
+
+.li-field-group:focus-within {
+  border-color: #339af0;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(51, 154, 240, 0.1);
+}
+
+/* Error border state */
+.li-field-error {
+  border-color: #fa5252 !important;
+  background: #fff5f5 !important;
+}
+
+.li-field-icon {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.li-field-group input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  padding-left: 12px;
+  outline: none;
+  font-size: 1rem;
+  color: #495057;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.li-field-group input::placeholder {
+  color: #adb5bd;
+}
+
+/* .error-hint */
+.li-error-hint {
+  color: #fa5252;
+  font-size: 0.85rem;
+  margin: 3px 0 10px 6px;
+}
+
+/* .login-action-btn — same exact blue pill */
+.li-action-btn {
+  width: 100%;
+  padding: 15px;
+  border-radius: 50px;
+  border: none;
+  background: #4c6ef5;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 16px;
+  box-shadow: 0 8px 15px rgba(76, 110, 245, 0.2);
+  transition: 0.3s;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.li-action-btn:hover {
+  background: #3b5bdb;
+  transform: translateY(-2px);
+}
+
+/* Return — outlined pill */
+.li-return-btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 50px;
+  border: 2px solid #dee2e6;
+  background: transparent;
+  color: #868e96;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.li-return-btn:hover {
+  border-color: #adb5bd;
+  color: #495057;
+  background: #f8f9fa;
+}
+
+/* Success box */
+.li-success-box {
+  background: #ebfbee;
+  border: 1px solid #b2f2bb;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-top: 16px;
+  text-align: center;
+}
+
+.li-success-box p {
+  color: #2f9e44;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.li-go-btn {
+  background: #4c6ef5;
+  border: none;
+  border-radius: 50px;
+  padding: 9px 26px;
+  color: white;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.2s;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.li-go-btn:hover {
+  background: #3b5bdb;
+  transform: translateY(-1px);
+}
+
+/* .ui-divider */
+.li-ui-divider {
+  height: 1px;
+  background: #e9ecef;
+  margin: 20px 0;
+}
+
+/* .signup-prompt */
+.li-signup-prompt {
+  color: #868e96;
+  font-size: 0.95rem;
+  text-align: center;
+  margin: 0;
+}
+
+.li-signup-prompt span {
+  color: #4c6ef5;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.li-signup-prompt span:hover {
+  text-decoration: underline;
+}

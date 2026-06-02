@@ -1,0 +1,16 @@
+package edu.infosys.lostFoundLocatorApplication.dao;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.*;
+import org.springframework.data.jpa.repository.Query;
+
+import edu.infosys.lostFoundLocatorApplication.bean.LostItem;
+
+public interface LostItemRepository extends JpaRepository<LostItem, String> {
+	@Query("SELECT max(lostItemId) from LostItem")
+	public String getLastId();
+	
+	@Query("SELECT a from LostItem a where a.status=false and a.username=?1")
+	public List<LostItem> getLostItemsByUsername(String username);
+ 
+}

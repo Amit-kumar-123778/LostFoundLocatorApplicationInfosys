@@ -1,0 +1,12 @@
+# Spring Boot secrets
+LostFoundLocator/LostFoundLocatorApplication/src/main/resources/application.properties
+LostFoundLocator/orpsHubApplication/src/main/resources/application.properties
+
+# Node
+node_modules/
+
+# Eclipse
+.metadata/
+
+# Logs
+*.log
